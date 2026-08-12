@@ -1,51 +1,18 @@
-import { readStore } from "@/lib/products-store";
+import { dbGetAll } from "@/lib/products-db";
 import type { Category, Product } from "@/types";
-import { supabase, isSupabaseConfigured, type ProductRow } from "@/lib/supabase/client";
 
 /**
  * Data access layer.
  * Every UI component reads products through this module only.
- * SUPABASE-READY: add the env vars and uncomment the query branches —
- * row mapping is already defined below (ProductRow -> Product).
+ * Reads route through lib/products-db (Supabase when configured, file otherwise).
  */
 
-function mapRow(row: ProductRow): Product {
-  return {
-    id: row.id,
-    slug: row.slug,
-    name: row.name,
-    brand: row.brand,
-    model: row.model,
-    category: row.category,
-    price: row.price,
-    compareAtPrice: row.compare_at_price ?? undefined,
-    isNew: row.is_new ?? false,
-    isFeatured: row.is_featured ?? false,
-    badge: row.badge ?? undefined,
-    images: row.images,
-    description: row.description,
-    sizes: row.sizes,
-    rating: row.rating,
-    stock: row.stock,
-  };
-}
-
 export async function getProducts(): Promise<Product[]> {
-  if (isSupabaseConfigured && supabase) {
-    // const { data, error } = await supabase.from("products").select("*").order("created_at", { ascending: false });
-    // if (error) throw error;
-    // return (data as ProductRow[]).map(mapRow);
-  }
-  return readStore();
+  return dbGetAll();
 }
 
 export async function getProductBySlug(slug: string): Promise<Product | undefined> {
-  if (isSupabaseConfigured && supabase) {
-    // const { data, error } = await supabase.from("products").select("*").eq("slug", slug).single();
-    // if (error || !data) return undefined;
-    // return mapRow(data as ProductRow);
-  }
-  const all = await readStore();
+  const all = await dbGetAll();
   return all.find((p) => p.slug === slug);
 }
 
