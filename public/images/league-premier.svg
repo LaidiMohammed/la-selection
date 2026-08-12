@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241A3E"/>
+      <stop offset="1" stop-color="#121024"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#8A63D2" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#8A63D2" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="star" viewBox="-1.2 -1.2 2.4 2.4">
+      <path d="M0,-1 L0.2245,-0.309 L0.9511,-0.309 L0.3633,0.118 L0.5878,0.809 L0,0.382 L-0.5878,0.809 L-0.3633,0.118 L-0.9511,-0.309 L-0.2245,-0.309 Z"/>
+    </symbol>
+    <symbol id="pl" viewBox="0 0 100 100">
+      <path d="M50,6 L90,17 L90,60 C90,82 50,96 50,96 C50,96 10,82 10,60 L10,17 Z" fill="#2E1544" stroke="#BFA05A" stroke-width="4"/>
+      <path d="M34,20 L45,10 L50,20 L55,10 L66,20 L61,32 L39,32 Z" fill="#BFA05A"/>
+      <text x="50" y="72" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">PL</text>
+    </symbol>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <use href="#star" transform="translate(650,220) scale(120)" fill="none" stroke="#BFA05A" stroke-opacity="0.09"/>
+  <use href="#star" transform="translate(140,830) scale(36)" fill="none" stroke="#BFA05A" stroke-opacity="0.12"/>
+
+  <rect x="24" y="24" width="752" height="952" rx="48" fill="none" stroke="#BFA05A" stroke-opacity="0.35" stroke-width="2"/>
+
+  <text x="400" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="26" letter-spacing="14" fill="#BFA05A">ENGLAND</text>
+
+  <use href="#pl" transform="translate(270,270) scale(2.6)"/>
+
+  <text x="400" y="800" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="4" fill="#FFFFFF">PREMIER</text>
+  <text x="400" y="890" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="78" font-weight="900" letter-spacing="4" fill="#FFFFFF">LEAGUE</text>
+
+  <use href="#star" transform="translate(332,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(366,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(400,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(434,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(468,705) scale(13)" fill="#E8C15A"/>
+
+  <text x="400" y="950" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" letter-spacing="7" fill="#BFA05A">EST. 1992 · THE WORLD&apos;S LEAGUE</text>
+</svg>

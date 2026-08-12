@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B3D24"/>
+      <stop offset="1" stop-color="#052012"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#16A34A" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#16A34A" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="star" viewBox="-1.2 -1.2 2.4 2.4">
+      <path d="M0,-1 L0.2245,-0.309 L0.9511,-0.309 L0.3633,0.118 L0.5878,0.809 L0,0.382 L-0.5878,0.809 L-0.3633,0.118 L-0.9511,-0.309 L-0.2245,-0.309 Z"/>
+    </symbol>
+    <symbol id="l1m" viewBox="0 0 100 100">
+      <path d="M50,6 L90,17 L90,60 C90,82 50,96 50,96 C50,96 10,82 10,60 L10,17 Z" fill="#F4F4F4" stroke="#E8C15A" stroke-width="4"/>
+      <path fill-rule="evenodd" fill="#D21034" d="M42,34 A16,16 0 1 0 42,66 A16,16 0 1 0 42,34 Z M47,37 A13,13 0 1 1 47,63 A13,13 0 1 1 47,37 Z"/>
+      <path fill="#D21034" d="M61,35.4 L62.35,39.55 L66.71,39.55 L63.18,42.11 L64.53,46.25 L61,43.69 L57.47,46.25 L58.82,42.11 L55.29,39.55 L59.65,39.55 Z"/>
+    </symbol>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <use href="#star" transform="translate(650,220) scale(120)" fill="none" stroke="#E8C15A" stroke-opacity="0.09"/>
+  <use href="#star" transform="translate(140,830) scale(36)" fill="none" stroke="#E8C15A" stroke-opacity="0.12"/>
+
+  <rect x="24" y="24" width="752" height="952" rx="48" fill="none" stroke="#E8C15A" stroke-opacity="0.35" stroke-width="2"/>
+
+  <text x="400" y="150" text-anchor="middle" font-family="Verdana, sans-serif" font-size="26" letter-spacing="14" fill="#E8C15A">ALGERIA</text>
+
+  <use href="#l1m" transform="translate(270,270) scale(2.6)"/>
+
+  <text x="400" y="790" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="80" font-weight="900" letter-spacing="4" fill="#FFFFFF">LIGUE 1</text>
+  <text x="400" y="878" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="52" font-weight="900" letter-spacing="6" fill="#E8C15A">MOBILIS</text>
+
+  <use href="#star" transform="translate(332,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(366,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(400,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(434,705) scale(13)" fill="#E8C15A"/>
+  <use href="#star" transform="translate(468,705) scale(13)" fill="#E8C15A"/>
+
+  <text x="400" y="950" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" letter-spacing="7" fill="#E8C15A">EST. 1962 · CHAMPIONS OF ALGERIA</text>
+</svg>

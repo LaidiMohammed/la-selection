@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050403"/>
+      <stop offset="0.55" stop-color="#14110B"/>
+      <stop offset="1" stop-color="#0A0906"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#BFA05A" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#BFA05A" stop-opacity="0"/>
+    </radialGradient>
+    <symbol id="star" viewBox="-1.2 -1.2 2.4 2.4">
+      <path d="M0,-1 L0.2245,-0.309 L0.9511,-0.309 L0.3633,0.118 L0.5878,0.809 L0,0.382 L-0.5878,0.809 L-0.3633,0.118 L-0.9511,-0.309 L-0.2245,-0.309 Z"/>
+    </symbol>
+    <symbol id="pl" viewBox="0 0 100 100">
+      <path d="M50,6 L90,17 L90,60 C90,82 50,96 50,96 C50,96 10,82 10,60 L10,17 Z" fill="#2E1544" stroke="#BFA05A" stroke-width="4"/>
+      <path d="M34,20 L45,10 L50,20 L55,10 L66,20 L61,32 L39,32 Z" fill="#BFA05A"/>
+      <text x="50" y="72" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF">PL</text>
+    </symbol>
+    <symbol id="ll" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="42" fill="#C1272D"/>
+      <circle cx="50" cy="50" r="33" fill="none" stroke="#E8C15A" stroke-width="5"/>
+      <circle cx="50" cy="50" r="12" fill="#FFFFFF"/>
+      <path d="M50,43.5 L56.18,52.01 L53.82,44.74 L46.18,44.74 L43.82,52.01 Z" fill="#C1272D"/>
+    </symbol>
+    <symbol id="l1" viewBox="0 0 100 100">
+      <polygon points="50,8 86,29 86,71 50,92 14,71 14,29" fill="#12224A" stroke="#BFA05A" stroke-width="5"/>
+      <text x="50" y="68" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#FFFFFF">L1</text>
+    </symbol>
+    <symbol id="l1m" viewBox="0 0 100 100">
+      <path d="M50,6 L90,17 L90,60 C90,82 50,96 50,96 C50,96 10,82 10,60 L10,17 Z" fill="#F4F4F4" stroke="#E8C15A" stroke-width="4"/>
+      <path fill-rule="evenodd" fill="#D21034" d="M42,34 A16,16 0 1 0 42,66 A16,16 0 1 0 42,34 Z M47,37 A13,13 0 1 1 47,63 A13,13 0 1 1 47,37 Z"/>
+      <path fill="#D21034" d="M61,35.4 L62.35,39.55 L66.71,39.55 L63.18,42.11 L64.53,46.25 L61,43.69 L57.47,46.25 L58.82,42.11 L55.29,39.55 L59.65,39.55 Z"/>
+    </symbol>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+
+  <use href="#star" transform="translate(820,280) scale(300)" fill="none" stroke="#BFA05A" stroke-opacity="0.07"/>
+  <use href="#star" transform="translate(280,760) scale(52)" fill="none" stroke="#BFA05A" stroke-opacity="0.1"/>
+  <use href="#star" transform="translate(1390,760) scale(26)" fill="none" stroke="#BFA05A" stroke-opacity="0.1"/>
+
+  <g stroke="#BFA05A" stroke-opacity="0.05" stroke-width="2">
+    <line x1="-100" y1="150" x2="1700" y2="620"/>
+    <line x1="-100" y1="230" x2="1700" y2="700"/>
+    <line x1="-100" y1="310" x2="1700" y2="780"/>
+    <line x1="-100" y1="390" x2="1700" y2="860"/>
+  </g>
+
+  <use href="#pl" transform="translate(265,545) scale(110)" opacity="0.5"/>
+  <use href="#ll" transform="translate(585,545) scale(110)" opacity="0.5"/>
+  <use href="#l1" transform="translate(905,545) scale(110)" opacity="0.5"/>
+  <use href="#l1m" transform="translate(1225,545) scale(110)" opacity="0.5"/>
+
+  <g font-family="Verdana, sans-serif" font-size="30" letter-spacing="4" fill="#BFA05A" opacity="0.35" text-anchor="middle">
+    <text x="320" y="790">PREMIER LEAGUE</text>
+    <text x="640" y="790">LA LIGA</text>
+    <text x="960" y="790">LIGUE 1</text>
+    <text x="1280" y="790">LIGUE 1 MOBILIS</text>
+  </g>
+
+  <line x1="600" y1="915" x2="1000" y2="915" stroke="#BFA05A" stroke-opacity="0.3"/>
+  <text x="800" y="955" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" letter-spacing="12" fill="#BFA05A" opacity="0.5">BE SELECTED · LA SÉLECTION</text>
+</svg>

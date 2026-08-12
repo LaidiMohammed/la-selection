@@ -1,0 +1,486 @@
+[
+  {
+    "id": "p1",
+    "slug": "nike-mercurial-vapor-16-elite",
+    "name": "Mercurial Vapor 16 Elite",
+    "brand": "Nike",
+    "model": "Mercurial Vapor 16 Elite FG",
+    "category": "boots",
+    "price": 45000,
+    "isNew": true,
+    "isFeatured": true,
+    "badge": "NEW",
+    "images": [
+      "/images/boots-mercurial.jpg",
+      "/images/category-boots.jpg",
+      "/images/hero.jpg"
+    ],
+    "description": "The lightest Mercurial yet. A sculpted Speed Cage wraps your foot for lockdown while the Aerotrack upper strikes clean through defenders. Built for players who only know one speed: maximum.",
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 42.5",
+      "EU 43",
+      "EU 44"
+    ],
+    "rating": 4.9,
+    "stock": 14
+  },
+  {
+    "id": "p2",
+    "slug": "nike-phantom-gx-2-elite",
+    "name": "Phantom GX 2 Elite",
+    "brand": "Nike",
+    "model": "Phantom GX 2 Elite AG",
+    "category": "boots",
+    "price": 38000,
+    "isNew": true,
+    "isFeatured": true,
+    "images": [
+      "/images/boots-phantom.jpg",
+      "/images/category-boots.jpg"
+    ],
+    "description": "Precision meets control. The Phantom GX 2's ghost-lace system frees up a pure strike zone, while the textured Tri-Radial studs bite into artificial turf for explosive turns.",
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44"
+    ],
+    "rating": 4.7,
+    "stock": 9
+  },
+  {
+    "id": "p3",
+    "slug": "adidas-predator-elite",
+    "name": "Predator Elite",
+    "brand": "Adidas",
+    "model": "Predator Elite FG",
+    "category": "boots",
+    "price": 40000,
+    "isNew": true,
+    "isFeatured": true,
+    "images": [
+      "/images/boots-predator.jpg",
+      "/images/category-boots.jpg"
+    ],
+    "description": "The return of the predator. HybridTouch leather with a high-res grip layer gives you swerve and dip on every shot. The control framework locks the midfoot for unshakeable stability.",
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 42.5",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "rating": 4.8,
+    "stock": 21
+  },
+  {
+    "id": "p4",
+    "slug": "adidas-copa-pure-3",
+    "name": "Copa Pure 3",
+    "brand": "Adidas",
+    "model": "Copa Pure 3 FG",
+    "category": "boots",
+    "price": 32000,
+    "compareAtPrice": 38000,
+    "isFeatured": true,
+    "badge": "SAVE 15%",
+    "images": [
+      "/images/boots-copa.jpg",
+      "/images/category-boots.jpg"
+    ],
+    "description": "Pure touch, pure class. A seamless K-leather forefoot with an extended collar gives the Copa Pure 3 that first-touch feel the greats demand. Made for the elegant finisher.",
+    "sizes": [
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44"
+    ],
+    "rating": 4.6,
+    "stock": 17
+  },
+  {
+    "id": "p5",
+    "slug": "puma-future-7-ultimate",
+    "name": "Future 7 Ultimate",
+    "brand": "Puma",
+    "model": "Future 7 Ultimate FG/AG",
+    "category": "boots",
+    "price": 34000,
+    "isNew": true,
+    "images": [
+      "/images/boots-future.jpg",
+      "/images/category-boots.jpg"
+    ],
+    "description": "Adaptive to the extreme. The PWRTAPE frame and FUZIONFIT360 upper mould to the shape of your foot for instant comfort — the Future 7 is made for creators who own the middle third.",
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44",
+      "EU 45"
+    ],
+    "rating": 4.5,
+    "stock": 11
+  },
+  {
+    "id": "p6",
+    "slug": "new-balance-furon-v7",
+    "name": "Furon v7",
+    "brand": "New Balance",
+    "model": "Furon v7 FG",
+    "category": "boots",
+    "price": 28000,
+    "compareAtPrice": 33000,
+    "badge": "SAVE 15%",
+    "images": [
+      "/images/boots-furon.jpg",
+      "/images/category-boots.jpg"
+    ],
+    "description": "Engineered for explosive acceleration. The Hypoknit collar and low-profile carbon plate make the Furon v7 one of the sharpest-striking boots on the market. A pure sprinter's weapon.",
+    "sizes": [
+      "EU 40",
+      "EU 41",
+      "EU 42",
+      "EU 43",
+      "EU 44"
+    ],
+    "rating": 4.4,
+    "stock": 6
+  },
+  {
+    "id": "p7",
+    "slug": "fc-barcelona-home-25-26-kit",
+    "name": "Barcelona Home 25/26",
+    "brand": "Nike",
+    "model": "FC Barcelona Home Jersey",
+    "category": "kits",
+    "price": 15000,
+    "isNew": true,
+    "isFeatured": true,
+    "badge": "NEW",
+    "images": [
+      "/images/kit-barca.jpg",
+      "/images/category-kits.jpg"
+    ],
+    "description": "Blaugrana, proud and loud. The new Barça home shirt pairs the club's iconic stripes with Dri-FIT ADV fabric, engineered to keep you cool under the Camp Nou lights.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.9,
+    "stock": 32
+  },
+  {
+    "id": "p8",
+    "slug": "real-madrid-home-25-26-kit",
+    "name": "Real Madrid Home 25/26",
+    "brand": "Adidas",
+    "model": "Real Madrid Home Jersey",
+    "category": "kits",
+    "price": 15000,
+    "isNew": true,
+    "badge": "NEW",
+    "images": [
+      "/images/kit-realmadrid.jpg",
+      "/images/category-kits.jpg"
+    ],
+    "description": "The iconic all-white. A reimagined collar and tonal crest detail pay homage to the club's European dynasty, while HEAT.RDY technology keeps champions at peak temperature.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.8,
+    "stock": 28
+  },
+  {
+    "id": "p9",
+    "slug": "psg-home-25-26-kit",
+    "name": "PSG Home 25/26",
+    "brand": "Nike",
+    "model": "Paris Saint-Germain Home Jersey",
+    "category": "kits",
+    "price": 15000,
+    "isNew": true,
+    "images": [
+      "/images/kit-psg.jpg",
+      "/images/category-kits.jpg"
+    ],
+    "description": "Paris is loud. The PSG home jersey mixes navy, red and the city's energy in a design that's unmistakably Parisian — made for nights at the Parc des Princes.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "stock": 19
+  },
+  {
+    "id": "p10",
+    "slug": "arsenal-home-25-26-kit",
+    "name": "Arsenal Home 25/26",
+    "brand": "Adidas",
+    "model": "Arsenal Home Jersey",
+    "category": "kits",
+    "price": 14000,
+    "compareAtPrice": 15000,
+    "badge": "SAVE 7%",
+    "images": [
+      "/images/kit-arsenal.jpg",
+      "/images/category-kits.jpg"
+    ],
+    "description": "Red, white and unmistakable. The Arsenal home shirt keeps the classic gunners identity with a modern fabric story — AEROREADY wicking keeps you sharp for 90+ minutes.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.6,
+    "stock": 15
+  },
+  {
+    "id": "p11",
+    "slug": "nike-pro-training-top",
+    "name": "Nike Pro Training Top",
+    "brand": "Nike",
+    "model": "Nike Pro Therma-FIT Top",
+    "category": "training",
+    "price": 8500,
+    "isNew": true,
+    "images": [
+      "/images/training-top.jpg",
+      "/images/category-training.jpg"
+    ],
+    "description": "Therma-FIT fleece keeps warmth in and distractions out. A slim, athletic cut with thumb loops locks the sleeves in place for clean sessions from first touch to final whistle.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.5,
+    "stock": 40
+  },
+  {
+    "id": "p12",
+    "slug": "adidas-tiro-24-training-jersey",
+    "name": "Tiro 24 Training Jersey",
+    "brand": "Adidas",
+    "model": "Adidas Tiro 24 Jersey",
+    "category": "training",
+    "price": 7500,
+    "compareAtPrice": 9000,
+    "badge": "SAVE 17%",
+    "images": [
+      "/images/tiro-jersey.jpg",
+      "/images/category-training.jpg"
+    ],
+    "description": "The training ground staple. AEROREADY mesh breathes through high-intensity drills, and the clean Tiro cut layers perfectly under a match-day kit.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "rating": 4.3,
+    "stock": 52
+  },
+  {
+    "id": "p13",
+    "slug": "nike-strike-training-ball",
+    "name": "Strike Training Ball",
+    "brand": "Nike",
+    "model": "Nike Strike FG Ball",
+    "category": "training",
+    "price": 4500,
+    "compareAtPrice": 5500,
+    "badge": "SAVE 18%",
+    "images": [
+      "/images/ball-strike.jpg",
+      "/images/category-training.jpg"
+    ],
+    "description": "Machine-stitched casing with a foam-backed carcass for a true, predictable flight. The Strike ball is built for daily reps — dead-ball drills, crossing practice and everything between.",
+    "sizes": [
+      "Size 5"
+    ],
+    "rating": 4.4,
+    "stock": 60
+  },
+  {
+    "id": "p14",
+    "slug": "adidas-performance-match-ball",
+    "name": "Performance Match Ball",
+    "brand": "Adidas",
+    "model": "Adidas Performance FIFA Ball",
+    "category": "accessories",
+    "price": 6500,
+    "isFeatured": true,
+    "badge": "FIFA QUALITY",
+    "images": [
+      "/images/ball-match.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "FIFA Quality certified with a seamless TPU casing and butyl bladder for optimal air retention. The game ball chosen for Sunday leagues with Saturday ambitions.",
+    "sizes": [
+      "Size 5"
+    ],
+    "rating": 4.7,
+    "stock": 45
+  },
+  {
+    "id": "p15",
+    "slug": "nike-grip-socks",
+    "name": "NikeGrip Socks",
+    "brand": "Nike",
+    "model": "Nike Elite Grip Sock",
+    "category": "accessories",
+    "price": 2500,
+    "isNew": true,
+    "images": [
+      "/images/socks.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "Zonal grip zones underfoot lock your foot inside the boot, cutting slippage on sharp cuts. A thick, cushioned sole absorbs impact from first step to full sprint.",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "rating": 4.6,
+    "stock": 80
+  },
+  {
+    "id": "p16",
+    "slug": "nike-mercurial-gk-gloves",
+    "name": "Mercurial GK Gloves",
+    "brand": "Nike",
+    "model": "Mercurial Touch GK Gloves",
+    "category": "accessories",
+    "price": 12000,
+    "isNew": true,
+    "badge": "GK",
+    "images": [
+      "/images/gloves-nike-mercurial.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "Pro-level grip for the last line of defence. The Mercurial Touch GK gloves pair a lightweight negative cut with a full latex palm for confident catches, even in the wet.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.7,
+    "stock": 18
+  },
+  {
+    "id": "p17",
+    "slug": "adidas-predator-pro-gk-gloves",
+    "name": "Predator Pro GK Gloves",
+    "brand": "Adidas",
+    "model": "Predator Pro GK Gloves",
+    "category": "accessories",
+    "price": 11000,
+    "isNew": true,
+    "badge": "GK",
+    "images": [
+      "/images/gloves-adidas-predator.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "Command your box. The Predator Pro GK gloves use an ergonomic cut and grippy latex palm with a strap closure for a locked-in feel on every dive and punch.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.6,
+    "stock": 22
+  },
+  {
+    "id": "p18",
+    "slug": "puma-future-gk-gloves",
+    "name": "Future GK Gloves",
+    "brand": "Puma",
+    "model": "Future Ultimate GK Gloves",
+    "category": "accessories",
+    "price": 9500,
+    "isNew": true,
+    "badge": "GK",
+    "images": [
+      "/images/gloves-puma-future.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "Modern keepers, covered. The Future GK gloves balance flexibility and protection with an elasticated cuff and soft latex palm — built for sweeper-keepers who play out.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "rating": 4.5,
+    "stock": 25
+  },
+  {
+    "id": "p19",
+    "slug": "nike-mercurial-lite-shin-guards",
+    "name": "Mercurial Lite Shin Guards",
+    "brand": "Nike",
+    "model": "Mercurial Lite Sleeve Guards",
+    "category": "accessories",
+    "price": 3500,
+    "badge": "PROTECTION",
+    "images": [
+      "/images/shin-nike-mercurial.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "Feather-light protection that disappears on the leg. The Mercurial Lite shin guards pair a low-profile plate with an anti-slip sleeve so you can forget you're wearing them.",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "rating": 4.5,
+    "stock": 55
+  },
+  {
+    "id": "p20",
+    "slug": "adidas-tiro-shin-guards",
+    "name": "Tiro Shin Guards",
+    "brand": "Adidas",
+    "model": "Tiro Performance Shin Guards",
+    "category": "accessories",
+    "price": 3000,
+    "badge": "PROTECTION",
+    "images": [
+      "/images/shin-adidas-tiro.jpg",
+      "/images/category-accessories.jpg"
+    ],
+    "description": "Hard shell, soft landing. The Tiro performance guards offer rigid frontal protection with breathable leg straps — a dependable companion for training and match day alike.",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "rating": 4.4,
+    "stock": 48
+  }
+]
